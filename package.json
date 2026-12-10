@@ -1,0 +1,22 @@
+{
+  "name": "engitrail-challenge-data-capstone-analytics-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EngiTrail data challenge (capstone): ingest three sources, model marts, gate bad loads and produce the weekly report.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "pipeline": "node src/run-pipeline.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "6.0.3",
+    "vitest": "5.1.0"
+  }
+}

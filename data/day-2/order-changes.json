@@ -1,0 +1,56 @@
+[
+  {
+    "seq": 13,
+    "op": "upsert",
+    "order_id": 1011,
+    "customer_id": 7,
+    "ordered_at": "2026-12-02T10:20:00Z",
+    "status": "placed",
+    "total_cents": 2200
+  },
+  {
+    "seq": 14,
+    "op": "upsert",
+    "order_id": 1012,
+    "customer_id": 1,
+    "ordered_at": "2026-12-02T18:00:00Z",
+    "status": "placed",
+    "total_cents": 6400
+  },
+  {
+    "seq": 15,
+    "op": "upsert",
+    "order_id": 1013,
+    "customer_id": 4,
+    "ordered_at": "2026-12-03T09:00:00Z",
+    "status": " Shiped",
+    "total_cents": 3150
+  },
+  {
+    "seq": 16,
+    "op": "upsert",
+    "order_id": 1008,
+    "customer_id": 2,
+    "ordered_at": "2026-11-30T07:05:00Z",
+    "status": "shipped",
+    "total_cents": 2750
+  },
+  {
+    "seq": 17,
+    "op": "delete",
+    "order_id": 1006,
+    "customer_id": null,
+    "ordered_at": null,
+    "status": null,
+    "total_cents": null
+  },
+  {
+    "seq": 18,
+    "op": "upsert",
+    "order_id": 1014,
+    "customer_id": null,
+    "ordered_at": "2026-12-03T20:10:00Z",
+    "status": "placed",
+    "total_cents": 900
+  }
+]

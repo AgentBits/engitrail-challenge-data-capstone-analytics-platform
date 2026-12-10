@@ -1,0 +1,72 @@
+[
+  {
+    "payment_id": "P-1012",
+    "order_id": 1012,
+    "kind": "capture",
+    "amount_cents": 6400,
+    "occurred_at": "2026-12-02T18:01:00Z"
+  },
+  {
+    "payment_id": "P-1013",
+    "order_id": 1013,
+    "kind": "capture",
+    "amount_cents": 3150,
+    "occurred_at": "2026-12-03T09:01:00Z"
+  },
+  {
+    "payment_id": "P-1014",
+    "order_id": 1014,
+    "kind": "capture",
+    "amount_cents": 900,
+    "occurred_at": "2026-12-03T20:11:00Z"
+  },
+  {
+    "payment_id": "P-1005",
+    "order_id": 1005,
+    "kind": "capture",
+    "amount_cents": 2950,
+    "occurred_at": "2026-12-04T10:00:00Z"
+  },
+  {
+    "payment_id": "R-1004",
+    "order_id": 1004,
+    "kind": "refund",
+    "amount_cents": 250,
+    "occurred_at": "2026-12-04T11:00:00Z"
+  },
+  {
+    "payment_id": "P-1015",
+    "order_id": 1015,
+    "kind": "capture",
+    "amount_cents": 2600,
+    "occurred_at": "2026-12-04T13:31:00Z"
+  },
+  {
+    "payment_id": "P-1016",
+    "order_id": 1016,
+    "kind": "capture",
+    "amount_cents": 4800,
+    "occurred_at": "2026-12-05T15:46:00Z"
+  },
+  {
+    "payment_id": "P-1017",
+    "order_id": 1017,
+    "kind": "capture",
+    "amount_cents": 3500,
+    "occurred_at": "2026-12-06T09:11:00Z"
+  },
+  {
+    "payment_id": "P-1018",
+    "order_id": 1018,
+    "kind": "capture",
+    "amount_cents": 1700,
+    "occurred_at": "2026-12-06T22:01:00Z"
+  },
+  {
+    "payment_id": "R-1018",
+    "order_id": 1018,
+    "kind": "refund",
+    "amount_cents": 1700,
+    "occurred_at": "2026-12-06T22:30:00Z"
+  }
+]
